@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+cookies.txt
+dados/
+tmp/
+scratch
+DESIGN.md
+.vitest/
+*.exe
